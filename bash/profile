@@ -62,6 +62,11 @@ if [ -d "${HOME}/Softwares/rvm/bin" ] ; then
     export PATH="${PATH}:$HOME/Softwares/rvm/bin"
 fi
 
+# Add some other environment variables
+if [ -f "${HOME}/.config/secrets/env" ]; then
+    . "${HOME}/.config/secrets/env"
+fi
+
 # >>> headroom persistent env >>>
 export HEADROOM_PORT="8787"
 export HEADROOM_HOST="127.0.0.1"
