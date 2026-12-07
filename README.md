@@ -50,6 +50,14 @@ The script will:
 
 **Nested destination** (e.g. `~/.config/foo`) — mirror the subdirectory structure inside the module directory (e.g. `<module>/config/foo`).
 
+## Credits
+
+Third-party content keeps its own license and copyright notice in its directory.
+
+| Path | Author | License | Source |
+|------|--------|---------|--------|
+| `claude/claude/skills/citation-checker/` | Stephen D. Turner | MIT | [UVADS/skills-agents](https://github.com/UVADS/skills-agents/tree/main/skills/citation-checker), from [stephenturner/skills](https://github.com/stephenturner/skills) |
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except the third-party content listed in Credits.
