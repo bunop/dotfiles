@@ -61,3 +61,6 @@ alias xclip="xclip -selection c"
 # on local active sessions
 alias br0-on='sudo nmcli connection up br0-port'
 alias br0-off='sudo nmcli connection down br0 && sudo nmcli connection up "Connessione via cavo 1"'
+
+# run tmux outside the terminal cgroup: survives logout (requires linger)
+alias tmux='systemd-run --user --scope --quiet tmux'
