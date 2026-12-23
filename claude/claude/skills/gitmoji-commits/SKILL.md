@@ -45,5 +45,5 @@ If the user asks to fix commit messages that already have the glyph (or wrong sh
 
 - For the tip commit only: `git commit --amend -m "..."`.
 - For multiple recent commits not yet pushed: `git filter-branch -f --msg-filter '...'` scoped to the affected range (avoid `git rebase -i`, which requires interactive input this environment doesn't support), or reset and recommit one at a time.
-- After rewriting, clean up: delete `refs/original/*` backup refs left by `filter-branch`, then `git reflog expire --expire=now --all && git gc --prune=now` so the old glyph-bearing commits don't linger as dangling objects (some tools/GUIs will otherwise show them as "duplicates").
+- After rewriting, clean up: delete `refs/original/*` backup refs left by `filter-branch`.
 - If any of the rewritten commits were already pushed, warn the user before rewriting that the eventual push will need `--force-with-lease`, since it changes commit hashes that a remote may already have.
