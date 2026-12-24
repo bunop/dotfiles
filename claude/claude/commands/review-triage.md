@@ -51,7 +51,7 @@ The comment explains what was changed and what was not, one entry per review poi
 - the reason, with the evidence for every "not needed" or "deferred" (file:line, command output, earlier decision)
 - for implemented points, the hash of the fixing commit
 
-If nothing was changed (no commit, no push), still post the comment, without hashes. Write it in the language of the existing PR discussion, defaulting to the language of the conversation.
+If nothing was changed (no commit, no push), still post the comment, without hashes. Write it in English, whatever the language of the conversation.
 
 ## 5. Report
 Answer in the user's language with one line per point: the verdict (done / not needed / deferred) and the reason, with the evidence for every "not needed". Finish with what was committed, the link to the PR comment, and what is still unchecked.
